@@ -18,3 +18,7 @@ This project currently contains 4 access-able classes which drive your HTTP requ
 4. SNMP Driver API - [linuxIP/snmp] 
 
 At this stage we want to keep things simple and avoid htaccess configurations/confusions to provide the proper way to create API endpoints. So in a primitive way we've created these 4 directories and their index.php files which will be serving your requests.
+
+***
+
+Each of classes mentioned above have the very first method named **info**, which provides the essential information regarding of the desired API you planing to use.
