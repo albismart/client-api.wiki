@@ -18,7 +18,7 @@ This project currently contains 4 access-able classes which drive your HTTP requ
 3. PPPoE Provisioning API - [linuxIP/pppoe]
 4. SNMP Driver API - [linuxIP/snmp] 
 
-At this stage we want to keep things simple and avoid htaccess configurations/confusions to provide the proper way to create API endpoints. So in a primitive way we've created these 4 directories and their index.php files which will be serving your requests.
+At this stage we want to keep things simple and avoid htaccess configurations/confusions to provide the proper way to create API endpoints. As a basic alternative we've created these 4 directories and their index.php files which will be serving your requests.
 
 ***
 
