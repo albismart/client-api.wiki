@@ -1,4 +1,4 @@
-`<?php
+```php <?php
 
 return array(
 	"api" => array(
@@ -29,4 +29,4 @@ return array(
 	)
 );
 
-?>`
+?>```
