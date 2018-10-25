@@ -1,25 +1,16 @@
 [Example config.php](https://github.com/albismart/client-api/wiki/Example-config.php)
 
 ***
-Helpers:
+Validators:
 
 isValidIPAddress
 
 isValidMacAddress
 
-config
-
-apiLatestVersionObject
-
 validateApiRequest
+***
 
-apiRequestAnchor
-
-readableTimeticks
-
-apiRootURL
-
-returnJson
+Filters:
 
 formatBytes
 
@@ -29,6 +20,20 @@ formatMegaBytes
 
 mapNetworkInfo
 
+readableTimeticks
+***
+Helpers:
+
+config
+
+apiLatestVersionObject
+
+apiRequestAnchor
+
+apiRootURL
+
+returnJson
+
 requestParam
 
 decimalMacFromHex
@@ -36,7 +41,7 @@ decimalMacFromHex
 configFileContent
 
 ***
-Path functions:
+Paths:
 
 base_path
 
