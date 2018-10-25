@@ -1,1 +1,1 @@
-Helpers
+[Example config.php](https://github.com/albismart/client-api/wiki/Example-config.php)
