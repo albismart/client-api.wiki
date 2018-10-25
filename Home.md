@@ -4,7 +4,8 @@ Greetings developers/engineers.
 
 Our Client-API intents to be simple and predictable when it comes on memorizing the actions.
 
-The API itself is managed through configurations you set during the setup wizard or on your config creation/writing process. The config.php file lives inside the config/ directory in the root directory of the project itself. The config directory itself has to be writable at least by service user apache or any other web service . In case you want to avoid using the setup wizard you can [hardcode a config.php](https://github.com/albismart/client-api/wiki/Example-config.php) returning an array with a set of configurations.
+The API itself is managed through configurations you set during the setup wizard or on your config creation/writing process. The config.php file lives inside the **config/** directory in the root directory of the project itself. The config directory has to be writable at least by service user apache or any other web service . 
+_In case you want to avoid using the setup wizard you can [hardcode a config.php](https://github.com/albismart/client-api/wiki/Example-config.php) returning an array with a set of configurations._
 
 This project currently contains 4 access-able classes which drive your HTTP requests into their respective methods and process the provided payload, returning the results of your actions.
 
