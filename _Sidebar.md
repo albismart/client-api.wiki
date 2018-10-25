@@ -1,6 +1,6 @@
 [Example config.php](https://github.com/albismart/client-api/wiki/Example-config.php)
 ***
-+ Validators
+Validators
 - isValidIPAddress
 - isValidMacAddress
 - validateApiRequest
