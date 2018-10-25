@@ -1,4 +1,5 @@
 ![Hello](https://media.giphy.com/media/xUNd9YPkhIBH2yFiN2/giphy.gif)
+
 Greetings developers/engineers.
 
 Our Client-API intents to be simple and predictable when it comes on memorizing the actions.
