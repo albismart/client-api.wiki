@@ -3,13 +3,13 @@
 Validators
 - isValidIPAddress
 - isValidMacAddress
-- validateApiRequest
+- validateApiRequest <br/>
 Filters <br/>
 - formatBytes
 - formatKiloBytes
 - formatMegaBytes
 - mapNetworkInfo
-- readableTimeticks
+- readableTimeticks <br/>
 Helpers <br/>
 - config
 - apiLatestVersionObject
@@ -18,7 +18,7 @@ Helpers <br/>
 - returnJson
 - requestParam
 - decimalMacFromHex
-- configFileContent
+- configFileContent <br/>
 Paths <br/>
 - base_path
 - dhcp_path
