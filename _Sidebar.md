@@ -1,16 +1,15 @@
 [Example config.php](https://github.com/albismart/client-api/wiki/Example-config.php)
 ***
-Validators: <br/>
-isValidIPAddress <br/>
-isValidMacAddress <br/>
-validateApiRequest <br/>
-***
-Filters: <br/>
-formatBytes <br/>
-formatKiloBytes <br/>
-formatMegaBytes <br/>
-mapNetworkInfo <br/>
-readableTimeticks <br/>
++ Validators
+- isValidIPAddress
+- isValidMacAddress
+- validateApiRequest
++ Filters
+- formatBytes
+- formatKiloBytes
+- formatMegaBytes
+- mapNetworkInfo
+- readableTimeticks
 ***
 Helpers: <br/>
 config <br/>
