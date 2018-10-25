@@ -1,17 +1,15 @@
 [Example config.php](https://github.com/albismart/client-api/wiki/Example-config.php)
-
 ***
 Validators:
-
+***
 isValidIPAddress
 
 isValidMacAddress
 
 validateApiRequest
 ***
-
 Filters:
-
+***
 formatBytes
 
 formatKiloBytes
@@ -23,7 +21,7 @@ mapNetworkInfo
 readableTimeticks
 ***
 Helpers:
-
+***
 config
 
 apiLatestVersionObject
@@ -42,7 +40,7 @@ configFileContent
 
 ***
 Paths:
-
+***
 base_path
 
 dhcp_path
