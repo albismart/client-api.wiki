@@ -4,28 +4,26 @@ Validators
 - isValidIPAddress
 - isValidMacAddress
 - validateApiRequest
-+ Filters
+Filters
 - formatBytes
 - formatKiloBytes
 - formatMegaBytes
 - mapNetworkInfo
 - readableTimeticks
-***
-Helpers: <br/>
-config <br/>
-apiLatestVersionObject <br/>
-apiRequestAnchor <br/>
-apiRootURL <br/>
-returnJson <br/>
-requestParam <br/>
-decimalMacFromHex <br/>
-configFileContent <br/>
-***
-Paths: <br/>
-base_path <br/>
-dhcp_path <br/>
-info_path <br/>
-pppoe_path <br/>
-snmp_path <br/>
-views_path <br/>
-config_path
+Helpers
+- config
+- apiLatestVersionObject
+- apiRequestAnchor
+- apiRootURL
+- returnJson
+- requestParam
+- decimalMacFromHex
+- configFileContent
+Paths
+- base_path
+- dhcp_path
+- info_path
+- pppoe_path
+- snmp_path
+- views_path
+- config_path
