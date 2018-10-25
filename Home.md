@@ -1,6 +1,6 @@
 ![Hello](https://media.giphy.com/media/xUNd9YPkhIBH2yFiN2/giphy.gif)
 
-Greetings developers/engineers.
+> Greetings developers/engineers.
 
 ## Client-API intents to be simple and predictable.
 When it comes on memorizing the actions you may repeat.
