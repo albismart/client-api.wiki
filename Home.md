@@ -13,10 +13,10 @@ _In case you want to avoid using the setup wizard you can [hardcode a config.php
 
 This project currently contains 4 access-able endpoints (classes) which handle your HTTP requests into their respective methods and process the provided payload, returning the results of your actions.
 
-1. [Server info](https://github.com/albismart/client-api/wiki/%5BAPI%5D-Server-info) - _GET: http://linuxip/info_
-2. [DHCP Provisioning](https://github.com/albismart/client-api/wiki/%5BAPI%5D-DHCP-Provisioning) - _GET: http://linuxip/dhcp_
-3. [PPPoE Provisioning](https://github.com/albismart/client-api/wiki/%5BAPI%5D-PPPoE-Provisioning) - _GET: http://linuxip/pppoe_
-4. [SNMP Driver](https://github.com/albismart/client-api/wiki/%5BAPI%5D-SNMP-driver) - _GET: http://linuxip/snmp_
+1. [Server info](https://github.com/albismart/client-api/wiki/%5BAPI%5D-Server-info) - _GET: htt<span>p://</span>linuxip/info_
+2. [DHCP Provisioning](https://github.com/albismart/client-api/wiki/%5BAPI%5D-DHCP-Provisioning) - _GET: htt<span>p://</span>linuxip/dhcp_
+3. [PPPoE Provisioning](https://github.com/albismart/client-api/wiki/%5BAPI%5D-PPPoE-Provisioning) - _GET: htt<span>p://</span>linuxip/pppoe_
+4. [SNMP Driver](https://github.com/albismart/client-api/wiki/%5BAPI%5D-SNMP-driver) - _GET: htt<span>p://</span>linuxip/snmp_
 
 At this stage we want to keep things simple and avoid htaccess configurations/confusions to provide the proper way to create API endpoints. As a basic alternative we've created these 4 directories and their index.php files which will be serving your requests. We'll be re-writing the API after pleasant feedback and analysis, using Symfony framework.
 
