@@ -3,7 +3,7 @@
 [[API] PPPoE Provisioning](https://github.com/albismart/client-api/wiki/%5BAPI%5D-PPPoE-Provisioning) <br/>
 [[API] SNMP driver](https://github.com/albismart/client-api/wiki/%5BAPI%5D-SNMP-driver)
 ***
-<div>Validators
+<div>Validators<br/>
 <ul>
 <li> isValidIPAddress </li>
 <li> isValidMacAddress </li>
@@ -11,26 +11,36 @@
 </ul>
 </div>
 <br/><br/>
-Filters <br/>
-- formatBytes
-- formatKiloBytes
-- formatMegaBytes
-- mapNetworkInfo
-- readableTimeticks <br/><br/>
-Helpers <br/>
-- config
-- apiLatestVersionObject
-- apiRequestAnchor
-- apiRootURL
-- returnJson
-- requestParam
-- decimalMacFromHex
-- configFileContent <br/><br/>
-Paths <br/>
-- base_path
-- dhcp_path
-- info_path
-- pppoe_path
-- snmp_path
-- views_path
-- config_path
+<div>Filters <br/>
+<ul>
+<li> formatBytes </li>
+<li> formatKiloBytes </li>
+<li> formatMegaBytes </li>
+<li> mapNetworkInfo </li>
+<li> readableTimeticks </li>
+</ul>
+</div>
+<br/><br/>
+<div> Helpers <br/>
+<ul>
+<li> config </li>
+<li> apiLatestVersionObject </li>
+<li> apiRequestAnchor </li>
+<li> apiRootURL </li>
+<li> returnJson </li>
+<li> requestParam </li>
+<li> decimalMacFromHex </li>
+<li> configFileContent </li>
+</ul>
+</div>
+<br/><br/>
+<div> Paths <br/>
+<ul>
+<li> base_path </li>
+<li> dhcp_path </li>
+<li> info_path </li>
+<li> pppoe_path </li>
+<li> snmp_path </li>
+<li> views_path </li>
+<li> config_path </li>
+</ul>
