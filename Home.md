@@ -1,9 +1,9 @@
 ![Hello](https://media.giphy.com/media/xUNd9YPkhIBH2yFiN2/giphy.gif)
 
-> Greetings developers/engineers.
+## Greetings developers/engineers.
 
-## Client-API intents to be simple and predictable.
-When it comes on memorizing the actions you may repeat.
+> Client-API intents to be simple and predictable.
+> When it comes on memorizing the actions you may repeat.
 
 The API itself is managed through configurations you set during the setup wizard or on your config creation/writing process. The config.php file lives inside the **config/** directory in the root directory of the project itself. The config directory has to be writable at least by service user apache or any other web service.
 
