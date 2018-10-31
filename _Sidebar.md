@@ -4,9 +4,13 @@
 [[API] SNMP driver](https://github.com/albismart/client-api/wiki/%5BAPI%5D-SNMP-driver)
 ***
 <div>Validators
-- isValidIPAddress
-- isValidMacAddress
-- validateApiRequest <br/><br/></div>
+<ul>
+<li> isValidIPAddress </li>
+<li> isValidMacAddress </li>
+<li> validateApiRequest </li>
+</ul>
+</div>
+<br/><br/>
 Filters <br/>
 - formatBytes
 - formatKiloBytes
