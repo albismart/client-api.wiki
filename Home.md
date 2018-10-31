@@ -2,7 +2,7 @@
 
 ## Greetings developers/engineers.
 
-The API itself is managed through configurations you set during the setup wizard or on your config creation/writing process. The config.php file lives inside the **config/** directory in the root directory of the project itself. Make sure **config/** dir is writeable (chmod: 777).
+The API itself is managed through configurations you set during the setup wizard or on your config creation/writing process. The [config.php](https://github.com/albismart/client-api/wiki/Example-config.php) file lives inside the **config/** directory in the root directory of the project itself. Make sure **config/** dir is writeable (chmod: 777).
 
 If you want to handle config file creation make it return an array with these data [config.php](https://github.com/albismart/client-api/wiki/Example-config.php).
 
@@ -11,15 +11,16 @@ If you want to handle config file creation make it return an array with these da
 > When it comes on memorizing the actions you may repeat.
 ***
 
-This project currently contains 4 accessible endpoints (classes) which handle your HTTP requests into their respective methods and process the provided payload, returning the results of your actions.
+This project currently provides 4 accessible endpoints (classes).
+Each of them handle your HTTP requests into their respective methods and process the request payload.
 
 1. [Server info](https://github.com/albismart/client-api/wiki/%5BAPI%5D-Server-info) - _GET: htt<span>p://</span>linuxip/info_
 2. [DHCP Provisioning](https://github.com/albismart/client-api/wiki/%5BAPI%5D-DHCP-Provisioning) - _GET: htt<span>p://</span>linuxip/dhcp_
 3. [PPPoE Provisioning](https://github.com/albismart/client-api/wiki/%5BAPI%5D-PPPoE-Provisioning) - _GET: htt<span>p://</span>linuxip/pppoe_
 4. [SNMP Driver](https://github.com/albismart/client-api/wiki/%5BAPI%5D-SNMP-driver) - _GET: htt<span>p://</span>linuxip/snmp_
 
-At this stage we want to keep things simple and avoid htaccess configurations/confusions to provide the proper way to create API endpoints. As a basic alternative we've created these 4 directories and their index.php files which will be serving your requests. We'll be re-writing the API after pleasant feedback and analysis, using Symfony framework.
+At this stage we have to keep things simple and avoid htaccess configurations/confusions to provide the proper way to create API endpoints. Basically we've created these 4 directories and their index.php's. Are the controllers that handle your requests.
 
 ***
 
-Each of classes mentioned above have the very first method named **info**, which provides the essential information regarding of the desired API you planing to use.
+Each of classes mentioned above have the very first method named **info**, which provides the essential information regarding of the desired API you planing to use. After we have a brighter vision through pleasant feedback and analysis, we'll be re-writing the API using Symfony framework and port it as a Laravel package too.
