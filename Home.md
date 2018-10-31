@@ -11,7 +11,7 @@ _In case you want to avoid using the setup wizard you can [hardcode a config.php
 
 ***
 
-This project currently contains 4 access-able endpoints (classes) which handle your HTTP requests into their respective methods and process the provided payload, returning the results of your actions.
+This project currently contains 4 accessible endpoints (classes) which handle your HTTP requests into their respective methods and process the provided payload, returning the results of your actions.
 
 1. [Server info](https://github.com/albismart/client-api/wiki/%5BAPI%5D-Server-info) - _GET: htt<span>p://</span>linuxip/info_
 2. [DHCP Provisioning](https://github.com/albismart/client-api/wiki/%5BAPI%5D-DHCP-Provisioning) - _GET: htt<span>p://</span>linuxip/dhcp_
