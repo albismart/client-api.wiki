@@ -3,10 +3,10 @@
 [[API] PPPoE Provisioning](https://github.com/albismart/client-api/wiki/%5BAPI%5D-PPPoE-Provisioning)
 [[API] SNMP driver](https://github.com/albismart/client-api/wiki/%5BAPI%5D-SNMP-driver)
 ***
-Validators
+<span>Validators
 - isValidIPAddress
 - isValidMacAddress
-- validateApiRequest <br/><br/><span></span>
+- validateApiRequest <br/><br/></span>
 Filters <br/>
 - formatBytes
 - formatKiloBytes
