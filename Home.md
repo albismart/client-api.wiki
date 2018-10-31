@@ -2,9 +2,9 @@
 
 ## Greetings developers/engineers.
 
-The API itself is managed through configurations you set during the setup wizard or on your config creation/writing process. The config.php file lives inside the **config/** directory in the root directory of the project itself. The config directory has to be writable at least by service user apache or any other web service.
+The API itself is managed through configurations you set during the setup wizard or on your config creation/writing process. The config.php file lives inside the **config/** directory in the root directory of the project itself. Make sure **config/** dir is writeable (chmod: 777).
 
-If you want to handle config file creation make it return an array with these data [hardcode a config.php](https://github.com/albismart/client-api/wiki/Example-config.php).
+If you want to handle config file creation make it return an array with these data [config.php](https://github.com/albismart/client-api/wiki/Example-config.php).
 
 ***
 > Client-API intents to be simple and predictable. <br/>
