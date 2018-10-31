@@ -23,4 +23,6 @@ At this stage we have to keep things simple and avoid htaccess configurations/co
 
 ***
 
-Each of classes mentioned above have the very first method named **info**, which provides the essential information regarding of the desired API you planing to use. After we have a brighter vision through pleasant feedback and analysis, we'll be re-writing the API using Symfony framework and port it as a Laravel package too.
+Each of classes mentioned above have the very first method named **info**, which provides the essential information regarding of the desired API you planing to use. 
+
+After we have a brighter vision through pleasant feedback and analysis, we'll be re-writing the API using Symfony framework and port it as a Laravel package too.
