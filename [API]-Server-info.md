@@ -58,30 +58,28 @@ Example URL: http://12.45.67.89/client-api/info?api_key=unique-secret-api-key&ac
 Returns JSON data as follows:
 ```json
 {
-   "stats": {
-      "uptime": {
-         "days":30,
-         "hours":"04",
-         "minutes":11,
-         "seconds":32
-      },
-      "disk": {
-         "total":"52.71 GB",
-         "free":"46.19 GB",
-         "used":"6.52 GB"
-      },
-      "memory": {
-         "total":"3.11 GB",
-         "free":"105.07 MB",
-         "used":"3.01 GB"
-      },
-      "ports": {
-         "ftp":true,
-         "sftp":true,
-         "telnet":false,
-         "snmp":false,
-         "mysql":true
-      }
+   "uptime": {
+      "days":30,
+      "hours":"04",
+      "minutes":11,
+      "seconds":32
+   },
+   "disk": {
+      "total":"52.71 GB",
+      "free":"46.19 GB",
+      "used":"6.52 GB"
+   },
+   "memory": {
+      "total":"3.11 GB",
+      "free":"105.07 MB",
+      "used":"3.01 GB"
+   },
+   "ports": {
+      "ftp":true,
+      "sftp":true,
+      "telnet":false,
+      "snmp":false,
+      "mysql":true
    }
 }
 ```
