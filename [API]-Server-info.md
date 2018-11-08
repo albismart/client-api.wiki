@@ -2,6 +2,6 @@ Time after time we need to perform checks on the server in order to troubleshoot
 
 So during the maintenance of your network it is also crucial to have a third eye focused on your machine status and health.
 
-|![alt text](http://albismart.com/bullseye.png "Bullseye")|Currently this API provides grouped information related your server as about and stats. Considering the static data we've set some rarely changed information in about group as OS, hostname and eth0 network configuration. Meanwhile stats group can be used in real-time graphs and have a bright focus on your machine resources.|
+<img src="http://albismart.com/bullseye.png" align="left" /> Currently this API provides grouped information related your server as about and stats. Considering the static data we've set some rarely changed information in about group as OS, hostname and eth0 network configuration. Meanwhile stats group can be used in real-time graphs and have a bright focus on your machine resources.
 
 Generally 
