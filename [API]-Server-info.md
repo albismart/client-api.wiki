@@ -51,7 +51,7 @@ Returns JSON data as follows:
 ```
 
 ***
-In case where you may need to narrow down the data collection, you can add the **action** attribute to your request as **GET** parameter; in the info API case **about** and **stats** methods are available.
+In case where you may need to narrow down the data collection, you can add the **action** attribute to your request as **GET** parameter; in the info API class **about** and **stats** methods are available.
 
 Example URL: http://12.45.67.89/client-api/info?api_key=unique-secret-api-key&action=stats
 
