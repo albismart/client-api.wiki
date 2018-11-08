@@ -9,6 +9,6 @@ In order to obtain your server info assuming you've installed the client-api per
 Example URL: http://12.45.67.89/client-api/info?api_key=unique-secret-api-key
 
 Returns JSON data as follows:
-```json
+```javascript
 {"about":{"os":"Linux 2.6.32-642.el6.i686","hostname":"localhost.localdomain","network":{"address":"172.22.0.2","subnet":"255.255.255.0","gateway":"172.22.0.255"}},"stats":{"uptime":{"days":30,"hours":"04","minutes":11,"seconds":32},"disk":{"total":"52.71 GB","free":"46.19 GB","used":"6.52 GB"},"memory":{"total":"3.11 GB","free":"105.07 MB","used":"3.01 GB"},"ports":{"ftp":true,"sftp":true,"telnet":false,"snmp":false,"mysql":true}}}
 ```
