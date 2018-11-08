@@ -6,6 +6,8 @@ So during the maintenance of your network it is also crucial to have a third eye
 
 In order to obtain your server info assuming you've installed the client-api perform a **GET** request on it via _domain_ or _IP_ to your server following with the directory to **client-api** and **info** directory finally attaching the **[api_key](https://github.com/albismart/client-api/wiki/Example-config.php)** (predefined in config.php) as a **GET** parameter.
 
+***
+
 Example URL: http://12.45.67.89/client-api/info?api_key=unique-secret-api-key
 
 Returns JSON data as follows:
