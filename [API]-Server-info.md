@@ -8,7 +8,7 @@ In order to obtain your server info assuming you've installed the client-api per
 
 ***
 
-Example URL: http://12.45.67.89/client-api/info?api_key=unique-secret-api-key
+Example URL: htt<span>p://</span>12.45.67.89/**client-api/info**?**api_key=unique-secret-api-key**
 
 Returns JSON data as follows:
 ```json
@@ -53,7 +53,7 @@ Returns JSON data as follows:
 ***
 In case where you may need to narrow down the data collection, you can add the **action** attribute to your request as _GET_ parameter; in the info API class **about** and **stats** methods are available.
 
-Example URL: http://12.45.67.89/client-api/info?api_key=unique-secret-api-key&action=stats
+Example URL: htt<span>p://</span>12.45.67.89/client-api/info?api_key=unique-secret-api-key**&action=stats**
 
 Returns JSON data as follows:
 ```json
