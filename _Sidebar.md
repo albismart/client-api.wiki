@@ -1,7 +1,7 @@
-[[API] Server info](https://github.com/albismart/client-api/wiki/%5BAPI%5D-Server-info) <br/>
-[[API] DHCP Provisioning](https://github.com/albismart/client-api/wiki/%5BAPI%5D-DHCP-Provisioning) <br/>
-[[API] PPPoE Provisioning](https://github.com/albismart/client-api/wiki/%5BAPI%5D-PPPoE-Provisioning) <br/>
-[[API] SNMP driver](https://github.com/albismart/client-api/wiki/%5BAPI%5D-SNMP-driver)
+[[API] Server info](https://github.com/albismart/client-api/wiki/Server-info) <br/>
+[[API] DHCP Provisioning](https://github.com/albismart/client-api/wiki/DHCP-Provisioning) <br/>
+[[API] PPPoE Provisioning](https://github.com/albismart/client-api/wiki/PPPoE-Provisioning) <br/>
+[[API] SNMP driver](https://github.com/albismart/client-api/wiki/SNMP-driver)
 ***
 <div>Validators<br/><br/>
 <ul>
