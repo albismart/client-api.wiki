@@ -14,10 +14,10 @@ If you want to handle config file creation make it return an array with these da
 This project currently provides 4 accessible endpoints (classes).
 Each of them handle your HTTP requests into their respective methods and process the request payload.
 
-1. [Server info](https://github.com/albismart/client-api/wiki/Server-info) - _GET: htt<span>p://</span>linuxip/info_
-2. [DHCP Provisioning](https://github.com/albismart/client-api/wiki/DHCP-Provisioning) - _GET: htt<span>p://</span>linuxip/dhcp_
-3. [PPPoE Provisioning](https://github.com/albismart/client-api/wiki/PPPoE-Provisioning) - _GET: htt<span>p://</span>linuxip/pppoe_
-4. [SNMP Driver](https://github.com/albismart/client-api/wiki/SNMP-driver) - _GET: htt<span>p://</span>linuxip/snmp_
+1. [Server info](https://github.com/albismart/client-api/wiki/Server-info) - _GET: htt<span>p://</span>linuxip/path-to-client-api/info_
+2. [DHCP Provisioning](https://github.com/albismart/client-api/wiki/DHCP-Provisioning) - _GET: htt<span>p://</span>linuxip/path-to-client-api/dhcp_
+3. [PPPoE Provisioning](https://github.com/albismart/client-api/wiki/PPPoE-Provisioning) - _GET: htt<span>p://</span>linuxip/path-to-client-api/pppoe_
+4. [SNMP Driver](https://github.com/albismart/client-api/wiki/SNMP-driver) - _GET: htt<span>p://</span>linuxip/path-to-client-api/snmp_
 
 At this stage we have to keep things simple and avoid htaccess configurations/confusions to provide the proper way to create API endpoints. Basically we've created these 4 directories and their index.php's. Are the controllers that handle your requests.
 
