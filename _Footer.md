@@ -1,1 +1,0 @@
-As of now you can visit http://at.albismart.com/client-api and perform tests you'd wish to see, as we fill up the Wiki section you will be able to perform API requests as instructed.
