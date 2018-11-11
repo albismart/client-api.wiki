@@ -7,7 +7,7 @@
 <ul>
 <li> <a href="https://github.com/albismart/client-api/wiki/Helpers">isValidIPAddress</a> </li>
 <li> <a href="https://github.com/albismart/client-api/wiki/Helpers">isValidMacAddress</a> </li>
-<li> <a href="https://github.com/albismart/client-api/wiki/Helpers">isValidateApiRequest</a> </li>
+<li> <a href="https://github.com/albismart/client-api/wiki/Helpers">isValidApiRequest</a> </li>
 </ul>
 </div>
 <br/>
